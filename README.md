@@ -28,7 +28,7 @@
 
 * **Building things to scratch my own itch** – if a tool doesn't exist, I make it
 * **Learning in public via Boot.dev** – working through CS fundamentals the fun way
-* **Making games with friends** – every Ludum Dare I team up to ship something playable
+* **Making games with friends** – regularly teaming up for Ludum Dare to ship something playable
 * **Exploring architecture patterns** – FSD, clean code, whatever keeps the codebase sane
 
 ## Connect
@@ -47,7 +47,7 @@
 <details>
 <summary>Random Facts</summary>
 
-* Participate in Ludum Dare every half year
+* Regularly participates in Ludum Dare game jams
 * Known as **Rayo** in the game dev world
 * Trained my ear — literally — with a pitch trainer I built myself
 * Thinks pixel art color theory is underrated
