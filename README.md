@@ -33,9 +33,13 @@
 
 ## Connect
 
-[![Twitter](https://img.shields.io/badge/-@depuschm-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/depuschm)
-[![Website](https://img.shields.io/badge/-dietmarpuschmann.com-FF5722?style=flat-square&logo=hugo&logoColor=white)](https://dietmarpuschmann.com)
+[![X](https://img.shields.io/badge/-@depuschm-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/depuschm)
+[![LinkedIn](https://img.shields.io/badge/-Dietmar_Puschmann-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dietmar-puschmann-1110b9212)
+[![Xing](https://img.shields.io/badge/-Dietmar_Puschmann-006567?style=flat-square&logo=xing&logoColor=white)](https://www.xing.com/profile/Dietmar_Puschmann)
+[![Instagram](https://img.shields.io/badge/-@dietmar.puschmann-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/dietmar.puschmann)
+[![YouTube](https://img.shields.io/badge/-Rayotimewalker-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/user/Rayotimewalker)
 [![itch.io](https://img.shields.io/badge/-rayo.itch.io-FA5C5C?style=flat-square&logo=itch.io&logoColor=white)](https://rayo.itch.io)
+[![Website](https://img.shields.io/badge/-dietmarpuschmann.com-FF5722?style=flat-square&logo=hugo&logoColor=white)](https://dietmarpuschmann.com)
 [![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/depuschm)
 
 ---
